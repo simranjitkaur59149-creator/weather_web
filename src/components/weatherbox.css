@@ -1,0 +1,222 @@
+/* --- Container (The Weather Card) --- */
+.container {
+  width: 90%;
+  max-width: 700px; 
+  margin: 20px auto; 
+  padding: 30px 20px;
+  border-radius: 30px;
+
+ 
+  max-height: 90vh;
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow:
+    0 0 40px rgba(0, 0, 0, 0.4),
+    inset 0 0 20px rgba(255, 255, 255, 0.02);
+
+  text-align: center;
+}
+.container::before {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 200, 100, 0.4),
+    transparent
+  );
+  filter: blur(1px);
+}
+
+/* Heading */
+.container h1 {
+  font-size: 4rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+/* Search box */
+.searchbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 50px;
+  padding: 5px 15px;
+  width: 90%;
+  max-width: 600px;
+  margin: 20px auto;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* Input */
+.inputbox {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+}
+
+.inputbox::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Button */
+.searchbutton {
+  font-weight: 500;
+  border-radius: 50px;
+  padding: 8px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  outline: none;
+  cursor: pointer;
+  background-color: rgba(0, 0, 0, 0.3);
+  color: white;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.searchbutton:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Grid */
+.grid-items {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  line-height: 40px;
+}
+
+/* Logo */
+.logo {
+  align-items: center;
+  width: 180px;
+  object-fit: cover;
+}
+
+/* Temp layouts */
+.temp {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  justify-content: center;
+  align-items: center;
+  gap: 36px;
+}
+
+.temp2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: space-between;
+  align-items: center;
+  line-height: 100px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .container {
+    padding: 40px 20px;
+    border-radius: 30px;
+  }
+
+  .container h1 {
+    font-size: 3rem;
+  }
+
+  .grid-items {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .logo {
+    width: 150px;
+  }
+
+  .temp2 {
+    grid-template-columns: 1fr;
+    line-height: 60px;
+    gap: 10px;
+  }
+
+  .searchbutton {
+    padding: 6px 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .container {
+    padding: 30px 15px;
+    margin: 20px auto;
+    border-radius: 20px;
+  }
+
+  .container h1 {
+    font-size: 2.2rem;
+  }
+
+  .grid-items {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .searchbox {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .inputbox {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .searchbutton {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .logo {
+    width: 120px;
+  }
+
+  .temp {
+    gap: 20px;
+  }
+
+  .temp2 {
+    grid-template-columns: 1fr;
+    line-height: 40px;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1100px;
+    padding: 80px 60px;
+  }
+
+  .container h1 {
+    font-size: 5rem;
+  }
+
+  .grid-items {
+    font-size: 34px;
+  }
+
+  .logo {
+    width: 250px;
+  }
+}

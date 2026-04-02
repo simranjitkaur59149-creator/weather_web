@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+/* Body default text color */
+body {
+    color: white;
+    font-family: Arial, sans-serif;
+    background-color: #050505; /* Deep dark background to match image */
+}
+
+/* Background Wrapper */
+.outer {
+    min-height: 100vh;
+    /* Updated to match the dark blue/black starry atmosphere */
+    background: radial-gradient(circle at center, #1a2a3a 0%, #05080a 100%);
+    background-image: url("assets/background.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding-top: 20px;
+}
